@@ -1,0 +1,35 @@
+{
+    "model_name": "ImprovedCNN",
+    "model_file": "improved_model.pt",
+    "dataset": "Fashion-MNIST",
+    "input_channels": 1,
+    "image_size": 28,
+    "num_classes": 10,
+    "class_names": [
+        "T-shirt/top",
+        "Trouser",
+        "Pullover",
+        "Dress",
+        "Coat",
+        "Sandal",
+        "Shirt",
+        "Sneaker",
+        "Bag",
+        "Ankle boot"
+    ],
+    "normalization_mean": [
+        0.286
+    ],
+    "normalization_std": [
+        0.353
+    ],
+    "dropout_rate": 0.3,
+    "augmentation": true,
+    "best_epoch": 15,
+    "best_validation_accuracy": 93.91666666666667,
+    "best_validation_loss": 0.17286579219500223,
+    "trainable_parameters": 897130,
+    "output_type": "logits",
+    "random_seed": 42,
+    "pytorch_version": "2.15.0+cpu"
+}

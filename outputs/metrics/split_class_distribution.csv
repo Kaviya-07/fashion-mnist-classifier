@@ -1,0 +1,11 @@
+Class ID,Class Name,Training,Validation,Testing,Total
+0,T-shirt/top,5400,600,1000,7000
+1,Trouser,5400,600,1000,7000
+2,Pullover,5400,600,1000,7000
+3,Dress,5400,600,1000,7000
+4,Coat,5400,600,1000,7000
+5,Sandal,5400,600,1000,7000
+6,Shirt,5400,600,1000,7000
+7,Sneaker,5400,600,1000,7000
+8,Bag,5400,600,1000,7000
+9,Ankle boot,5400,600,1000,7000

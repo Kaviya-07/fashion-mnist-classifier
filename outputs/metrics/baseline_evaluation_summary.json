@@ -1,0 +1,20 @@
+{
+    "Model": "BaselineCNN",
+    "Test Images": 10000,
+    "Correct Predictions": 9212,
+    "Incorrect Predictions": 788,
+    "Test Accuracy": 0.9212,
+    "Test Accuracy Percentage": 92.12,
+    "Test Loss": 0.23271891663074493,
+    "Macro Precision": 0.9212482693306324,
+    "Macro Recall": 0.9212,
+    "Macro F1 Score": 0.9209678906706473,
+    "Weighted Precision": 0.9212482693306323,
+    "Weighted Recall": 0.9212,
+    "Weighted F1 Score": 0.9209678906706473,
+    "Evaluation Time Seconds": 5.67405360005796,
+    "Images Per Second": 1762.4084481503403,
+    "Device": "cpu",
+    "Best Epoch": 7,
+    "Best Validation Accuracy": 93.48333333333333
+}

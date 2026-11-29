@@ -1,0 +1,2 @@
+Model,Epochs Completed,Batch Size,Learning Rate,Optimizer,Loss Function,Best Epoch,Best Validation Accuracy,Best Epoch Validation Loss,Final Training Accuracy,Final Validation Accuracy,Final Training Loss,Final Validation Loss,Total Training Time Seconds,Total Training Time Minutes,Device
+BaselineCNN,15,64,0.001,Adam,CrossEntropyLoss,7,93.48333333333333,0.19125915930668513,98.8037037037037,93.16666666666666,0.03284563256593214,0.3192497939070066,830.1473701000214,13.835789501667023,cpu

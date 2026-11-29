@@ -1,0 +1,4 @@
+Prediction Group,Total Images,Average Confidence,Median Confidence,Minimum Confidence,Maximum Confidence,Confidence Above 90 Percent
+All Predictions,10000,93.5098,99.8083,26.2076,100.0000,8062
+Correct Predictions,9212,95.4161,99.8881,26.5058,100.0000,7927
+Incorrect Predictions,788,71.2241,71.4632,26.2076,99.9877,135

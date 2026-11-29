@@ -1,0 +1,2 @@
+Model,Test Images,Correct Predictions,Incorrect Predictions,Test Accuracy,Test Accuracy Percentage,Test Loss,Macro Precision,Macro Recall,Macro F1 Score,Weighted Precision,Weighted Recall,Weighted F1 Score,Evaluation Time Seconds,Images Per Second,Device,Best Epoch,Best Validation Accuracy
+BaselineCNN,10000,9212,788,0.921200,92.120000,0.232719,0.921248,0.921200,0.920968,0.921248,0.921200,0.920968,5.674054,1762.408448,cpu,7,93.483333

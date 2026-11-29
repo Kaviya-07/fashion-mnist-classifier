@@ -1,0 +1,20 @@
+{
+    "Model": "BaselineCNN",
+    "Total Test Images": 10000,
+    "Correct Predictions": 9212,
+    "Incorrect Predictions": 788,
+    "Test Accuracy Percentage": 92.12,
+    "Overall Error Percentage": 7.88,
+    "High Confidence Threshold": 90.0,
+    "High Confidence Errors": 135,
+    "High Confidence Error Share": 17.131979695431472,
+    "Average Correct Prediction Confidence": 95.41613892889708,
+    "Average Incorrect Prediction Confidence": 71.22406701776649,
+    "Highest Error Rate Class": "Shirt",
+    "Highest Class Error Percentage": 25.3,
+    "Lowest Error Rate Class": "Sandal",
+    "Lowest Class Error Percentage": 1.6,
+    "Most Confused Actual Class": "Shirt",
+    "Most Confused Predicted Class": "T-shirt/top",
+    "Most Confused Pair Error Count": 107
+}

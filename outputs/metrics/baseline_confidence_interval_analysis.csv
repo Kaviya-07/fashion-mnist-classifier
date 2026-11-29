@@ -1,0 +1,7 @@
+Confidence Range,Total Predictions,Correct Predictions,Incorrect Predictions,Observed Accuracy Percentage
+0-20%,0,0,0,
+20-40%,31,11,20,35.4839
+40-60%,470,257,213,54.6809
+60-80%,789,505,284,64.0051
+80-90%,648,512,136,79.0123
+90-100%,8062,7927,135,98.3255

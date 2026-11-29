@@ -1,0 +1,2 @@
+Model,Epochs Completed,Batch Size,Learning Rate,Optimizer,Loss Function,Dropout Rate,Data Augmentation,Trainable Parameters,Best Epoch,Best Validation Accuracy,Best Epoch Validation Loss,Final Training Accuracy,Final Validation Accuracy,Final Training Loss,Final Validation Loss,Total Training Time Seconds,Total Training Time Minutes,Device
+ImprovedCNN,15,64,0.001,Adam,CrossEntropyLoss,0.3,True,897130,15,93.91666666666667,0.17286579219500223,93.49074074074075,93.91666666666667,0.17782171897976487,0.17286579219500223,1657.384494200116,27.62307490333527,cpu

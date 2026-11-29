@@ -1,0 +1,2 @@
+Model,Best Epoch,Best Validation Accuracy,Verified Parameter Tensors,Maximum Logit Difference,Validation Images Verified,Matching Predictions,Validation Batch Accuracy,Checkpoint Size MiB,Exported Model Size MiB,Size Reduction Percentage,Verification Status,Device
+BaselineCNN,7,93.48333333333333,8,0.0,64,64,98.4375,4.846592903137207,1.612166404724121,66.7360878674055,Passed,cpu

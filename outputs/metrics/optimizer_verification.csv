@@ -1,0 +1,2 @@
+Model,Loss Function,Optimizer,Learning Rate,Batch Size,Initial Loss,Loss Before Update,Loss After Update,Updated Parameter Tensors,Device
+BaselineCNN,CrossEntropyLoss,Adam,0.001,64,2.282378911972046,2.282378911972046,2.1447513103485107,8,cpu

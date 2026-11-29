@@ -1,0 +1,50 @@
+Rank,Actual Class,Predicted Class,Misclassified Images,Actual Class Images,Class Error Percentage,Contribution to Total Errors
+1,Shirt,T-shirt/top,107,1000,10.7000,13.5787
+2,Shirt,Pullover,65,1000,6.5000,8.2487
+3,T-shirt/top,Shirt,64,1000,6.4000,8.1218
+4,Coat,Shirt,57,1000,5.7000,7.2335
+5,Coat,Pullover,48,1000,4.8000,6.0914
+6,Shirt,Coat,46,1000,4.6000,5.8376
+7,Pullover,Shirt,36,1000,3.6000,4.5685
+8,Pullover,Coat,35,1000,3.5000,4.4416
+9,Dress,Coat,32,1000,3.2000,4.0609
+10,Shirt,Dress,30,1000,3.0000,3.8071
+11,Ankle boot,Sneaker,30,1000,3.0000,3.8071
+12,Dress,T-shirt/top,28,1000,2.8000,3.5533
+13,T-shirt/top,Dress,19,1000,1.9000,2.4112
+14,T-shirt/top,Pullover,17,1000,1.7000,2.1574
+15,Coat,Dress,16,1000,1.6000,2.0305
+16,Pullover,T-shirt/top,15,1000,1.5000,1.9036
+17,Dress,Shirt,15,1000,1.5000,1.9036
+18,Sneaker,Ankle boot,15,1000,1.5000,1.9036
+19,Dress,Pullover,11,1000,1.1000,1.3959
+20,Sandal,Sneaker,9,1000,0.9000,1.1421
+21,Sneaker,Sandal,9,1000,0.9000,1.1421
+22,Trouser,Dress,8,1000,0.8000,1.0152
+23,Bag,T-shirt/top,8,1000,0.8000,1.0152
+24,Pullover,Dress,7,1000,0.7000,0.8883
+25,Sandal,Ankle boot,7,1000,0.7000,0.8883
+26,Bag,Dress,5,1000,0.5000,0.6345
+27,T-shirt/top,Coat,4,1000,0.4000,0.5076
+28,Trouser,Shirt,4,1000,0.4000,0.5076
+29,Bag,Pullover,4,1000,0.4000,0.5076
+30,Bag,Sneaker,4,1000,0.4000,0.5076
+31,Ankle boot,Sandal,4,1000,0.4000,0.5076
+32,Trouser,Coat,3,1000,0.3000,0.3807
+33,Dress,Trouser,3,1000,0.3000,0.3807
+34,Shirt,Bag,3,1000,0.3000,0.3807
+35,T-shirt/top,Sandal,2,1000,0.2000,0.2538
+36,T-shirt/top,Bag,2,1000,0.2000,0.2538
+37,Shirt,Trouser,2,1000,0.2000,0.2538
+38,Bag,Sandal,2,1000,0.2000,0.2538
+39,Bag,Shirt,2,1000,0.2000,0.2538
+40,T-shirt/top,Ankle boot,1,1000,0.1000,0.1269
+41,Trouser,T-shirt/top,1,1000,0.1000,0.1269
+42,Trouser,Pullover,1,1000,0.1000,0.1269
+43,Trouser,Bag,1,1000,0.1000,0.1269
+44,Pullover,Trouser,1,1000,0.1000,0.1269
+45,Coat,T-shirt/top,1,1000,0.1000,0.1269
+46,Coat,Bag,1,1000,0.1000,0.1269
+47,Bag,Coat,1,1000,0.1000,0.1269
+48,Bag,Ankle boot,1,1000,0.1000,0.1269
+49,Ankle boot,Pullover,1,1000,0.1000,0.1269

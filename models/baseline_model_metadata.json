@@ -1,0 +1,33 @@
+{
+    "model_name": "BaselineCNN",
+    "model_file": "baseline_model.pt",
+    "dataset": "Fashion-MNIST",
+    "input_channels": 1,
+    "image_size": 28,
+    "num_classes": 10,
+    "class_names": [
+        "T-shirt/top",
+        "Trouser",
+        "Pullover",
+        "Dress",
+        "Coat",
+        "Sandal",
+        "Shirt",
+        "Sneaker",
+        "Bag",
+        "Ankle boot"
+    ],
+    "normalization_mean": [
+        0.286
+    ],
+    "normalization_std": [
+        0.353
+    ],
+    "best_epoch": 7,
+    "best_validation_accuracy": 93.48333333333333,
+    "best_validation_loss": 0.19125915930668513,
+    "trainable_parameters": 421642,
+    "output_type": "logits",
+    "random_seed": 42,
+    "pytorch_version": "2.15.0+cpu"
+}

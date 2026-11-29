@@ -1,0 +1,102 @@
+{
+    "predicted_class_id": 9,
+    "predicted_class": "Ankle boot",
+    "confidence": 0.99980229139328,
+    "confidence_percentage": 99.980229139328,
+    "top_predictions": [
+        {
+            "rank": 1,
+            "class_id": 9,
+            "class_name": "Ankle boot",
+            "confidence": 0.99980229139328,
+            "confidence_percentage": 99.980229139328
+        },
+        {
+            "rank": 2,
+            "class_id": 7,
+            "class_name": "Sneaker",
+            "confidence": 0.0001963024988071993,
+            "confidence_percentage": 0.01963024988071993
+        },
+        {
+            "rank": 3,
+            "class_id": 5,
+            "class_name": "Sandal",
+            "confidence": 1.4760470321562025e-06,
+            "confidence_percentage": 0.00014760470321562025
+        }
+    ],
+    "all_probabilities": [
+        {
+            "class_id": 0,
+            "class_name": "T-shirt/top",
+            "probability": 4.892458313476844e-11,
+            "probability_percentage": 4.892458313476844e-09
+        },
+        {
+            "class_id": 1,
+            "class_name": "Trouser",
+            "probability": 2.351651859355819e-12,
+            "probability_percentage": 2.351651859355819e-10
+        },
+        {
+            "class_id": 2,
+            "class_name": "Pullover",
+            "probability": 2.323590625463723e-11,
+            "probability_percentage": 2.323590625463723e-09
+        },
+        {
+            "class_id": 3,
+            "class_name": "Dress",
+            "probability": 1.0670102995602448e-10,
+            "probability_percentage": 1.0670102995602448e-08
+        },
+        {
+            "class_id": 4,
+            "class_name": "Coat",
+            "probability": 4.54026122254092e-10,
+            "probability_percentage": 4.54026122254092e-08
+        },
+        {
+            "class_id": 5,
+            "class_name": "Sandal",
+            "probability": 1.4760470321562025e-06,
+            "probability_percentage": 0.00014760470321562025
+        },
+        {
+            "class_id": 6,
+            "class_name": "Shirt",
+            "probability": 5.886875986682583e-10,
+            "probability_percentage": 5.8868759866825826e-08
+        },
+        {
+            "class_id": 7,
+            "class_name": "Sneaker",
+            "probability": 0.0001963024988071993,
+            "probability_percentage": 0.01963024988071993
+        },
+        {
+            "class_id": 8,
+            "class_name": "Bag",
+            "probability": 8.534304374308022e-10,
+            "probability_percentage": 8.534304374308022e-08
+        },
+        {
+            "class_id": 9,
+            "class_name": "Ankle boot",
+            "probability": 0.99980229139328,
+            "probability_percentage": 99.980229139328
+        }
+    ],
+    "inference_time_ms": 1.9339000573381782,
+    "device": "cpu",
+    "model_name": "ImprovedCNN",
+    "preprocessing_time_ms": 4.965299973264337,
+    "total_time_ms": 7.643899996764958,
+    "input_shape": [
+        1,
+        1,
+        28,
+        28
+    ]
+}

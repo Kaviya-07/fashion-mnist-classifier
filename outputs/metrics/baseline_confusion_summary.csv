@@ -1,0 +1,2 @@
+Model,Total Images,Correct Predictions,Incorrect Predictions,Test Accuracy Percentage,Error Percentage,Best Performing Class,Best Class Recall Percentage,Lowest Performing Class,Lowest Class Recall Percentage,Most Confused Actual Class,Most Confused Predicted Class,Highest Confusion Count
+BaselineCNN,10000,9212,788,92.12,7.8799999999999955,Sandal,98.4,Shirt,74.7,Shirt,T-shirt/top,107

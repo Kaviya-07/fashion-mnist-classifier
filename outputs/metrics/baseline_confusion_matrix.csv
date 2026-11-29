@@ -1,0 +1,11 @@
+Actual Class,T-shirt/top,Trouser,Pullover,Dress,Coat,Sandal,Shirt,Sneaker,Bag,Ankle boot
+T-shirt/top,891,0,17,19,4,2,64,0,2,1
+Trouser,1,982,1,8,3,0,4,0,1,0
+Pullover,15,1,906,7,35,0,36,0,0,0
+Dress,28,3,11,911,32,0,15,0,0,0
+Coat,1,0,48,16,877,0,57,0,1,0
+Sandal,0,0,0,0,0,984,0,9,0,7
+Shirt,107,2,65,30,46,0,747,0,3,0
+Sneaker,0,0,0,0,0,9,0,976,0,15
+Bag,8,0,4,5,1,2,2,4,973,1
+Ankle boot,0,0,1,0,0,4,0,30,0,965

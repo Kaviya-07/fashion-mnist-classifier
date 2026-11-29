@@ -1,0 +1,14 @@
+Property,Value
+Dataset Name,Fashion-MNIST
+Total Images,70000
+Training Images,60000
+Testing Images,10000
+Number of Classes,10
+Image Height,28
+Image Width,28
+Channels,1
+Minimum Pixel Value,0
+Maximum Pixel Value,255
+Dataset Mean,0.286041
+Dataset Standard Deviation,0.353024
+Class Distribution,Balanced

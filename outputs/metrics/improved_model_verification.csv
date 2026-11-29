@@ -1,0 +1,2 @@
+Model,Trainable Parameters,Dropout Rate,Observed Dropout Percentage,Verified Gradient Tensors,Forward Pass,Batch Normalization,Dropout,Real Dataset Batch,Backpropagation,Device,Verification Status
+ImprovedCNN,897130,0.3,29.638671875,13,Passed,Passed,Passed,Passed,Passed,cpu,Passed

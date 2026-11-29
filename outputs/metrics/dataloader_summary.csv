@@ -1,0 +1,4 @@
+Dataset,Total Images,Batch Size,Total Batches,Last Batch Size,Number Workers
+Training,54000,64,844,48,0
+Validation,6000,64,94,48,0
+Testing,10000,64,157,16,0

@@ -1,0 +1,11 @@
+Class ID,Class Name,Total Images,Correct Predictions,Incorrect Predictions,Class Accuracy Percentage
+0,T-shirt/top,1000,891,109,89.1000
+1,Trouser,1000,982,18,98.2000
+2,Pullover,1000,906,94,90.6000
+3,Dress,1000,911,89,91.1000
+4,Coat,1000,877,123,87.7000
+5,Sandal,1000,984,16,98.4000
+6,Shirt,1000,747,253,74.7000
+7,Sneaker,1000,976,24,97.6000
+8,Bag,1000,973,27,97.3000
+9,Ankle boot,1000,965,35,96.5000
