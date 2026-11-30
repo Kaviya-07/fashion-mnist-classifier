@@ -1,0 +1,11 @@
+Class,BaselineCNN F1 (%),ImprovedCNN F1 (%)
+T-shirt/top,86.8844,86.9477
+Trouser,98.7928,99.0973
+Pullover,88.2611,89.2554
+Dress,91.2826,93.4249
+Coat,87.7878,89.7716
+Sandal,98.3508,98.6547
+Shirt,77.6104,78.0041
+Sneaker,96.6815,96.8672
+Bag,98.2828,98.5622
+Ankle boot,97.0337,96.9270

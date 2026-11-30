@@ -15,8 +15,8 @@ def render_comparison():
 
     render_header(
         "Model Comparison",
-        "Compare Baseline CNN and Improved CNN "
-        "architecture, accuracy and efficiency."
+        "Compare both CNNs using the same held-out test set, "
+        "alongside their architecture and training cost."
     )
 
     metadata_path = (
@@ -109,6 +109,16 @@ def render_comparison():
 
         comparison = pd.read_csv(comparison_path)
 
+        st.caption("Both models are evaluated on the same 10,000 Fashion-MNIST test images.")
+
+        if len(comparison) == 2:
+            baseline = comparison.loc[comparison["Model"] == "BaselineCNN"].iloc[0]
+            improved = comparison.loc[comparison["Model"] == "ImprovedCNN"].iloc[0]
+            a, b, c = st.columns(3)
+            a.metric("Test accuracy change", f"{improved['Test Accuracy (%)'] - baseline['Test Accuracy (%)']:+.2f} pp")
+            b.metric("Macro F1 change", f"{improved['Macro F1 (%)'] - baseline['Macro F1 (%)']:+.2f} pp")
+            c.metric("Parameter change", f"{(improved['Trainable Parameters'] / baseline['Trainable Parameters'] - 1) * 100:+.1f}%")
+
         st.dataframe(
             comparison,
             use_container_width=True,
@@ -124,10 +134,7 @@ def render_comparison():
 
     else:
 
-        st.info(
-            "Complete the Step 22 comparison script "
-            "to generate detailed performance metrics."
-        )
+        st.info("Run `python -m src.evaluate_improved` and then `python -m src.compare_models` to generate the comparison.")
 
     tab1, tab2, tab3 = st.tabs([
         "Performance",

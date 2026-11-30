@@ -13,6 +13,8 @@ A deep learning-based clothing classification application developed using PyTorc
 - Model performance and comparison dashboards
 - Downloadable prediction reports
 - Automated testing using Pytest
+- Held-out test evaluation and baseline vs. improved CNN comparison
+- Project report with methodology, results and limitations
 
 ## Dataset
 
@@ -36,6 +38,17 @@ python -m streamlit run app.py
 ```
 
 Open http://localhost:8501 in your browser.
+
+## Evaluation and Comparison
+
+The baseline and improved CNNs are compared on the same 10,000-image Fashion-MNIST test set. To refresh the selected ImprovedCNN evaluation and comparison tables/plots:
+
+```bash
+python -m src.evaluate_improved
+python -m src.compare_models
+```
+
+The baseline evaluation can be regenerated with `python -m src.evaluate`. See [reports/project_report.md](reports/project_report.md) for the approach, results, analysis and limitations.
 
 ## Limitations
 

@@ -30,7 +30,13 @@ def apply_styles():
     [data-testid="stSidebar"] span { color: #F5F4FA; }
 
     [data-testid="stSidebar"] [data-testid="stSidebarContent"] { padding-top: 0; }
-    [data-testid="stSidebar"] .block-container { padding: 6.2rem 1.55rem 1.5rem; }
+    [data-testid="stSidebar"] .block-container {
+        box-sizing: border-box;
+        width: 100%;
+        min-width: 0;
+        padding: 6.2rem 1.3rem 1.5rem;
+        overflow-x: hidden;
+    }
     [data-testid="stSidebar"] [data-testid="stRadio"] > label { display: none; }
     [data-testid="stSidebar"] [role="radiogroup"] {
         gap: 5px;
@@ -84,9 +90,9 @@ def apply_styles():
         margin: 0;
     }
 
-    .sidebar-brand { display: block; color: #FFFFFF; font-size: 28px; font-weight: 800; letter-spacing: -0.8px; margin: 0 0 0.65rem 0.8rem; }
+    .sidebar-brand { display: block; box-sizing: border-box; max-width: 100%; color: #FFFFFF; font-size: 26px; font-weight: 800; letter-spacing: -0.8px; margin: 0 0 0.65rem 0.25rem; white-space: nowrap; }
     .brand-accent { color: #8EC3FF !important; }
-    .sidebar-subtitle { display: block; color: #E0E9F7 !important; font-size: 11px; letter-spacing: 2.3px; margin: 0 0 3.9rem 0.8rem; white-space: nowrap; }
+    .sidebar-subtitle { display: block; box-sizing: border-box; max-width: 100%; color: #E0E9F7 !important; font-size: 10px; letter-spacing: 1.4px; line-height: 1.6; margin: 0 0 3.9rem 0.25rem; white-space: normal; overflow-wrap: anywhere; }
 
     [data-testid="stMetric"] {
         background: #FFFFFF;

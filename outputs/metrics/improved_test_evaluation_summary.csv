@@ -1,0 +1,2 @@
+Model,Test Images,Correct Predictions,Incorrect Predictions,Test Accuracy,Test Accuracy Percentage,Test Loss,Macro Precision,Macro Recall,Macro F1 Score,Weighted Precision,Weighted Recall,Weighted F1 Score,Evaluation Time Seconds,Images Per Second,Device,Best Epoch,Best Validation Accuracy,Trainable Parameters
+ImprovedCNN,10000,9279,721,0.9279,92.78999999999999,0.20257587113380432,0.9273284471565553,0.9279,0.9275120639137509,0.9273284471565554,0.9279,0.9275120639137509,3.8733950999994704,2581.714424124037,cpu,15,93.91666666666667,897130

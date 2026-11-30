@@ -1,6 +1,6 @@
 import streamlit as st
 
-from src.config import CLASS_NAMES
+from src.config import BASE_DIR, CLASS_NAMES
 from ui.styles import render_header
 
 
@@ -23,6 +23,15 @@ def render_about():
     model training, evaluation, optimization and
     web application deployment.
     """)
+
+    report_path = BASE_DIR / "reports" / "project_report.md"
+    if report_path.exists():
+        st.download_button(
+            "Download Project Report",
+            data=report_path.read_bytes(),
+            file_name="Fashion-MNIST-Project-Report.md",
+            mime="text/markdown",
+        )
 
     st.subheader("Dataset Information")
 

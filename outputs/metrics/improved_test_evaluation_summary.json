@@ -1,0 +1,21 @@
+{
+  "Model": "ImprovedCNN",
+  "Test Images": 10000,
+  "Correct Predictions": 9279,
+  "Incorrect Predictions": 721,
+  "Test Accuracy": 0.9279,
+  "Test Accuracy Percentage": 92.78999999999999,
+  "Test Loss": 0.20257587113380432,
+  "Macro Precision": 0.9273284471565553,
+  "Macro Recall": 0.9279,
+  "Macro F1 Score": 0.9275120639137509,
+  "Weighted Precision": 0.9273284471565554,
+  "Weighted Recall": 0.9279,
+  "Weighted F1 Score": 0.9275120639137509,
+  "Evaluation Time Seconds": 3.8733950999994704,
+  "Images Per Second": 2581.714424124037,
+  "Device": "cpu",
+  "Best Epoch": 15,
+  "Best Validation Accuracy": 93.91666666666667,
+  "Trainable Parameters": 897130
+}
