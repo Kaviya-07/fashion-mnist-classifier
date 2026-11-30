@@ -1,0 +1,26 @@
+Test ID,Test Description,Expected Result,Actual Result,Status
+TC01,Public URL access,Application opens,Application opened successfully,Passed
+TC02,Model loading,Model Ready displayed,Model loaded successfully,Passed
+TC03,T-shirt sample,Prediction generated,Prediction displayed,Passed
+TC04,Ankle boot sample,Prediction generated,Prediction displayed,Passed
+TC05,JPG upload,Prediction generated,,Pending
+TC06,PNG upload,Prediction generated,,Pending
+TC07,Unsupported format,File rejected,,Pending
+TC08,Oversized file,File rejected,,Pending
+TC09,Corrupted image,Error displayed,,Pending
+TC10,Confidence score,Valid percentage displayed,,Pending
+TC11,Top 3 predictions,Three predictions displayed,,Pending
+TC12,Class probabilities,Ten probabilities displayed,,Pending
+TC13,Probability sum,Approximately 100 percent,,Pending
+TC14,Preprocessing visualization,Five stages displayed,,Pending
+TC15,JSON download,File downloaded,,Pending
+TC16,CSV download,File downloaded,,Pending
+TC17,Clear results,Results cleared,,Pending
+TC18,Change input,Previous prediction cleared,,Pending
+TC19,Model performance page,Metrics and charts displayed,,Pending
+TC20,Model comparison page,Comparison displayed,,Pending
+TC21,About project page,Project information displayed,,Pending
+TC22,Mobile responsiveness,Application usable,,Pending
+TC23,Incognito access,Public application accessible,,Pending
+TC24,Repeated predictions,Application remains functional,,Pending
+TC25,No image selected,Classify button disabled,,Pending
